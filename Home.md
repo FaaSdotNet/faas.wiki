@@ -1,5 +1,7 @@
 # Form as a service project in dotNet
 
+[Task text - CZ](https://is.muni.cz/auth/el/1433/podzim2016/PV247/op/Projekty.pdf)
+
 ## Description
 This project will provide simple Forms schema creation and submissions for users.
 
